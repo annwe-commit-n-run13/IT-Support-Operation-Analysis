@@ -6,7 +6,7 @@ An end-to-end data analytics and operational optimization case study evaluating 
 
 ## Executive Dashboard Preview
 
-![Interactive Excel Dashboard]("D:\self practice and projects\IT Ticket Analysis\dashboard_excel.png")
+![Interactive Excel Dashboard](images/dashboard_excel.png)
 
 *Interactive Excel dashboard featuring dynamic KPI cards, 8 linked Pivot visualizations, and multi-dimensional slicers (`Year`, `Priority`, `Request Category`, `Severity`) for live executive exploration.*
 
@@ -47,7 +47,7 @@ To ensure visual trends were backed by statistical rigor rather than random vari
 
 | Category Distribution (ANOVA) | Priority Routing Audit (Chi-Square) |
 | :---: | :---: |
-| ![ANOVA Boxplot]("D:\self practice and projects\IT Ticket Analysis\1_anova_catVstime_boxplot.png") | ![Chi-Square Heatmap]("D:\self practice and projects\IT Ticket Analysis\4_chisquare_priority_heatmap.png") |
+| ![ANOVA Boxplot](images/1_anova_catVstime_boxplot.png") | ![Chi-Square Heatmap](images/4_chisquare_priority_heatmap.png") |
 
 ---
 
