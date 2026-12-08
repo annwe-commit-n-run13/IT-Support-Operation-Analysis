@@ -47,7 +47,7 @@ To ensure visual trends were backed by statistical rigor rather than random vari
 
 | Category Distribution (ANOVA) | Priority Routing Audit (Chi-Square) |
 | :---: | :---: |
-| ![ANOVA Boxplot](images/1_anova_catVstime_boxplot.png") | ![Chi-Square Heatmap](images/4_chisquare_priority_heatmap.png") |
+| ![ANOVA Boxplot](images/1_anova_catVstime_boxplot.png) | ![Chi-Square Heatmap](images/4_chisquare_priority_heatmap.png) |
 
 ---
 
